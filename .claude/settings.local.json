@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "WebFetch(domain:open.larksuite.com)",
+      "WebSearch",
+      "Bash(git add:*)"
+    ]
+  }
+}
