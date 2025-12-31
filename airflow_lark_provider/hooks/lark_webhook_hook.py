@@ -1,4 +1,4 @@
-from typing import Any, Optional, Dict
+from typing import Any, Optional, Dict, Tuple
 from urllib.parse import urlparse
 import requests
 import json
